@@ -1,28 +1,50 @@
 {
-  "main": "node_modules/expo/AppEntry.js",
+  "name": "pokedex-react-native",
+  "version": "3.0.0",
+  "private": true,
+  "main": "index.ts",
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "eject": "expo eject"
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint . --max-warnings 0 && prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit",
+    "export:web": "expo export --platform web"
   },
   "dependencies": {
-    "@expo/vector-icons": "^12.0.0",
-    "axios": "0.26.0",
-    "expo": "~43.0.2",
-    "expo-constants": "~12.1.3",
-    "expo-status-bar": "~1.1.0",
-    "expo-updates": "~0.10.15",
-    "react": "17.0.1",
-    "react-dom": "17.0.1",
-    "react-native": "0.64.3",
-    "react-native-paper": "4.9.2",
-    "react-native-web": "0.17.1",
-    "translate-google-api": "^1.0.4"
+    "@expo/metro-runtime": "~58.0.19",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~58.1.4",
+    "expo-asset": "~58.0.21",
+    "expo-font": "~58.0.12",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-paper": "^5.15.5",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-web": "^0.21.4"
   },
   "devDependencies": {
-    "@babel/core": "^7.12.9"
-  },
-  "private": true
+    "@testing-library/react-native": "^14.1.1",
+    "@types/jest": "30.0.0",
+    "@types/react": "~19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "~58.0.4",
+    "eslint-config-prettier": "^10.2.0",
+    "jest": "~30.5.2",
+    "jest-expo": "~58.0.17",
+    "prettier": "^3.10.3",
+    "test-renderer": "~1.3",
+    "typescript": "~6.0.3"
+  }
 }
